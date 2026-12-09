@@ -6,5 +6,17 @@
       { "model": "heading3", "view": "h3", "title": "Überschrift 3", "class": "ckEditorH3" },
       { "model": "heading4", "view": "h4", "title": "Überschrift 4", "class": "ckEditorH4" }
     ]
+  },
+  "link": {
+    "decorators": {
+      "openInNewTab": {
+        "mode": "manual",
+        "label": "Open in a new tab",
+        "attributes": {
+          "target": "_blank",
+          "rel": "noopener noreferrer"
+        }
+      }
+    }
   }
 }

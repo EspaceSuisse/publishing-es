@@ -1,4 +1,4 @@
-dateModified: 1795623050
+dateModified: 1796820366
 elementSources:
   craft\elements\Asset:
     -
@@ -103,8 +103,9 @@ elementSources:
         - status
         - 'field:2e6b1f37-5bf3-41f9-9d33-83817ab9080b' # Sticky
         - postDate
+        - dateCreated
         - dateUpdated
-        - 'field:c344dec6-0346-4e67-99e0-ec1552b8946f' # Lightswitch
+        - authors
       type: native
     -
       heading: ''
@@ -606,18 +607,7 @@ plugins:
     enabled: true
     schemaVersion: 1.0.0
     settings:
-      apiKey: dxbxzkdtpcfngumnvynfpnwx
-      whitelistedFieldTypes:
-        - craft\redactor\Field
-        - benf\neo\Field
-        - verbb\supertable\fields\SuperTableField
-        - craft\fields\Categories
-        - craft\fields\ContentBlock
-        - craft\fields\Matrix
-        - craft\fields\PlainText
-        - craft\fields\Table
-        - craft\fields\Users
-        - craft\ckeditor\Field
+      apiKey: bmlqzihlcpisgyzdivhlrqzt
   relax:
     edition: standard
     enabled: true
