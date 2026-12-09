@@ -1,4 +1,4 @@
-dateModified: 1796820366
+dateModified: 1796821380
 elementSources:
   craft\elements\Asset:
     -
@@ -415,7 +415,7 @@ plugins:
     edition: standard
     enabled: true
     licenseKey: RQLRFXJIQ243O56I9B1CE9E6
-    schemaVersion: 5.14.0
+    schemaVersion: 5.16.0
     settings:
       apiKey: ''
       cacheActionRequests: false
@@ -549,8 +549,6 @@ plugins:
         - putyourlightson\blitz\drivers\integrations\DatastarIntegration
         - putyourlightson\blitz\drivers\integrations\SeomaticIntegration
       maxRetryAttempts: 10
-      maxUriIndexLength: 767
-      maxUriLength: 2048
       mutexTimeout: 1
       onlyCacheLowercaseUris: false
       outputComments: true
@@ -626,7 +624,7 @@ plugins:
     edition: standard
     enabled: true
     licenseKey: LINW6FOG2CXFP5F7BHE5PF66
-    schemaVersion: 1.1.0
+    schemaVersion: 1.3.0
   view-count:
     edition: standard
     enabled: true

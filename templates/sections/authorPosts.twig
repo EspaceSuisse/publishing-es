@@ -39,7 +39,16 @@
 				</div>
 			</div>
 
-			{% set articles = craft.entries.section('article').authorId(author.id).all() %}
+			{% set articles = craft.entries()
+				.section('article')
+				.authorId(author.id)
+				.with([
+					'imgAufmacher',
+					'fCatGenre',
+					'fCatSubject',
+				])
+				.all()
+			%}
 
 			{% if author.fGender == 'male' %}
 				{% set authorGenitive = 'des Autors' | t %}
