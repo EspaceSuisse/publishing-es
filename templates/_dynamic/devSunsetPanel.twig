@@ -1,12 +1,32 @@
 
-    {% js %}
-        console.groupCollapsed('🟡 Article Sunset Debug');
-            console.table({
-                postDate: "{{ entry.postDate|date('d. M Y') }}",
-                sunsetDate: "{{ articleSunset|date('d. M Y') }}",
-                isSunset: {{ isSunset ? 'true' : 'false' }},
-                daysLeft: {{ daysLeft }},
-                freeForAll: {{ freeForAll ? 'true' : 'false' }}
-            });
-        console.groupEnd();
-    {% endjs %}
+{% js %}
+    console.groupCollapsed('🟡 Article Sunset Debug');
+
+    const hasAccessCookie = /(?:^|;\s*)hasAccess=1(?:;|$)/.test(document.cookie);
+    const protectedArticle = document.getElementById('protected-article');
+
+    console.table({
+        postDate: "{{ entry.postDate|date('d. M Y') }}",
+        sunsetDate: "{{ articleSunset|date('d. M Y') }}",
+        isSunset: {{ isSunset ? 'true' : 'false' }},
+        daysLeft: {{ daysLeft }},
+        freeForAll: {{ freeForAll ? 'true' : 'false' }},
+
+        craftLoggedIn: {{ currentUser ? 'true' : 'false' }},
+        craftUsername: "{{ currentUser ? currentUser.username : 'anonymous' }}",
+
+        hasAccessCookie: hasAccessCookie,
+        articleExists: !!protectedArticle,
+        hasSunsetClass: protectedArticle?.classList.contains('articleIsSunset') ?? false,
+        documentCookie: document.cookie
+    });
+
+    console.groupEnd();
+
+    console.log('[Sunset Debug] Cookie:', document.cookie);
+    console.log('[Sunset Debug] Craft user:', {{ currentUser ? 'true' : 'false' }});
+    console.log('[Sunset Debug] Blur:', document.querySelector('#protected-article')?.classList.contains('articleIsSunset'));
+
+    blitzCachedPage: document.cookie.includes('hasAccess=') &&
+    document.querySelector('#protected-article')?.classList.contains('articleIsSunset')
+{% endjs %}
