@@ -71,8 +71,7 @@
 
 
 {# Check if article has Image #}
-{% set hasNoImage = entry.imgAufmacher.one() is null %}
-{% set noImageSubjectColor = entry.fCatGenre.one() %}
+{% set noImageSubjectColor = articleGenre.one() %}
 
 {# Sunset class is rendered uniformly for all visitors; per-user unlock
    is handled client-side via the hasAccess cookie + unlockScript. #}
