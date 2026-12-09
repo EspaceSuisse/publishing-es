@@ -7,8 +7,6 @@
 
 
 	{% set image = queryParam.imgAufmacher[0] ?? null %}
-	{% set catGenre = queryParam.fCatGenre.all() %}
-	{% set catSubject = queryParam.fCatSubject.all() %}
 	{% set noImg = image ? false : true %}
 
 	{# if there is a catchy title use this. otherwise fallback to regular title #}
