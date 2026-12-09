@@ -25,11 +25,11 @@
     <atom:link rel="self"  href="{{ siteUrl ~ 'feeds/feed-' ~ language |slice(0,2) }}.rss" />
     <description>{{ 'Neuste Artikel in' | t (language) ~ ' ' ~ language }}</description>
     <language>{{ language }}</language>
-    <generator>Craft CMS</generator>
+    <generator>Craft CMS 5</generator>
 
     {% set deSiteHandle = 'default' %}
     {% set frSiteHandle = 'espacesuissePublishingFr' %}
-    {% set utmTracker = '?utm_source=social&utm_medium=organic_social' %}
+    {% set utmTracker = '?utm_source=social&utm_medium=social&utm_campaign=rss_autopost' %}
     
 
     {% for item in feedEntries %}

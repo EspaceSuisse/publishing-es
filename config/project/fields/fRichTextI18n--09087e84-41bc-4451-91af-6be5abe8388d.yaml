@@ -4,7 +4,8 @@ instructions: null
 name: 'Text i18n'
 searchable: true
 settings:
-  advancedLinkFields: null
+  advancedLinkFields:
+    - target
   availableTransforms: ''
   availableVolumes: ''
   characterLimit: null
@@ -46,6 +47,8 @@ settings:
     - fontColor
     - removeFormat
   wordLimit: null
+tip: null
 translationKeyFormat: null
 translationMethod: language
 type: craft\ckeditor\Field
+warning: null
