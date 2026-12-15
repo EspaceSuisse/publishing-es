@@ -95,7 +95,11 @@
 		</div>
 	</article>
 	{% include "_components/bottomMetaArticle" %}
-	{% include "_components/articleMoreArticles" %}
+
+    {# you can disable further articles via lightswitch #}
+    {% if entry.fSwitchOn %}
+        {% include "_components/articleMoreArticles" %}
+    {% endif %}
     {% include "_components/ersteHilfe" %}
 
 	{% include "_dynamic/lightboxInitiator" %}

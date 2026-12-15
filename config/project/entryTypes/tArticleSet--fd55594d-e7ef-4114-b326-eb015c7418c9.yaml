@@ -201,6 +201,23 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            dateAdded: '2026-12-15T11:49:36+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d59333c3-49a3-4ba8-b3c5-b4013b420c99 # Lightswitch On
+            handle: null
+            instructions: 'Sollen «Das könnte dich auch noch intressieren» related Artikel angezeigt werden?'
+            label: 'Weitere Artikel?'
+            oldFieldUid: d59333c3-49a3-4ba8-b3c5-b4013b420c99 # Lightswitch On
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 930705c5-6c16-44ab-b0b5-99683467edb6
+            userCondition: null
+            warning: null
+            width: 100
         name: Head
         uid: 111ec320-d642-467e-9a0a-54b565df12b6
         userCondition: null

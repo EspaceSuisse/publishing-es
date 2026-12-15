@@ -1,5 +1,10 @@
 {% import '_macros/macroCatOverview' as macroCat %}
-<aside class="gridArticle furtherArticles">
-	{% include "_components/newsFurther" %}
-</aside>
+
+{# you can disable further articles via lightswitch #}
+{% if entry.fSwitchOn %}
+    <aside class="gridArticle furtherArticles">
+		{% include "_components/newsFurther" %}
+	</aside>
+{% endif %}
+
 {% include "_components/ersteHilfe" %}

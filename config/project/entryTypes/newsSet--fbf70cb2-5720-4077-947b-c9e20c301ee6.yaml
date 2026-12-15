@@ -176,6 +176,23 @@ fieldLayouts:
             userCondition: null
             warning: null
             width: 100
+          -
+            dateAdded: '2026-12-15T11:56:56+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d59333c3-49a3-4ba8-b3c5-b4013b420c99 # Lightswitch On
+            handle: null
+            instructions: 'Sollen «Vielleicht interessiert Sie auch» Artikel Links angezeigt werden?'
+            label: 'Weitere Artikel Anzeige'
+            oldFieldUid: d59333c3-49a3-4ba8-b3c5-b4013b420c99 # Lightswitch On
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f91d6fda-8c55-4d3f-89e5-80d74a39a099
+            userCondition: null
+            warning: null
+            width: 100
         name: Content
         uid: 46985eca-763e-4a7d-b60e-641a84fcffd3
         userCondition: null
