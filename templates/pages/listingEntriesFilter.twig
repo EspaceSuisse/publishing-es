@@ -27,7 +27,6 @@
 	{% if sectionFilter %}
 		{% set query = query.section(sectionFilter) %}
 	{% endif %}
-
 	{% set allEntries = query.all() %}
 
 	{# Handle empty results #}
@@ -62,9 +61,7 @@
 	<article class="listingGrid">
 		
 		{% include "_components/header/headerBrand" %}
-		{% if category.group.handle == 'catSubject' %}
-			{% include "_components/header/headerCatList" %}
-		{% endif %}
+		{% include "_components/header/headerCatList" %}
         
 		{# First block: 1 Item #}
 		{% for item in allEntries | slice(0, sliceA) %}
