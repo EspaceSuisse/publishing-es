@@ -19,7 +19,6 @@
     a {
         color: var(--txtColor);
         padding: 3px;
-        background-color: var(--backgroundColor);
         text-decoration: none;
         @media (max-width: 48rem) {
             background-color: var(--colorES-brand-blue);

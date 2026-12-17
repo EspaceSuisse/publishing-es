@@ -1,5 +1,6 @@
-{% set accessMessage %}
+{# Show the user different messages depending on the login status #}
 
+<p class="accessMessage">
     {% set memberLoginPage = craft.entries.section('memberLogin').one() %}
     {% set currentUser = craft.app.user.identity %}
 
@@ -17,5 +18,4 @@
         <a href="https://www.espacesuisse.ch/de/verband/mitglieder">{{ 'Werden Sie Mitglied' | t }}</a>
     {% endif %}
 {% endset %}
-
-<p class="accessMessage">{{ accessMessage|raw }}</p>
+</p>

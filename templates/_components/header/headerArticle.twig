@@ -21,7 +21,11 @@
 
 		<div class="{{ smallerGrid }} headMeta">
 			{{ macroPostDate.postDate(entry.postDate, true) }}
-			{% include "_components/articleSunsetMsg" %}
+			{{ craft.blitz.includeDynamic('_components/articleSunsetMsg', {
+				freeForAll: freeForAll,
+				daysLeft: daysLeft,
+				isSunset: isSunset
+			}) }}
 		</div>
 
 		<h1 class="{{ smallerGrid }} topicTitle">
